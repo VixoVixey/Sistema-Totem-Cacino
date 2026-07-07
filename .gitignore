@@ -1,0 +1,65 @@
+# Cache de Python y compilación
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Pruebas y cobertura
+.pytest_cache/
+.tox/
+.coverage
+.cache
+htmlcov/
+
+# Variables de entorno y credenciales (⚠️ NUNCA subir claves a Git)
+.env
+.env.enc
+!.env.example
+
+# Carpetas de compilación y empaquetado (PyInstaller)
+build/
+dist/
+
+# Carpetas de salida del instalador de Windows (Inno Setup)
+userdesktop/
+Instalador/
+
+# Archivos de base de datos pesados o con datos reales (db_vales.sql e inserts reales)
+scriptBD_Vales.sql
+db_vales.sql
+
+# Conservar la carpeta logs vacía en Git, pero ignorar su contenido
+logs/*
+!logs/.gitkeep
+
+# Archivos temporales de sistema operativo y editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
